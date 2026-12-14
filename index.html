@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>时光框功能介绍</title>
+<meta name="description" content="Homeframe 时光框功能介绍、技术支持与隐私政策。">
+<style>
+:root{--bg:#fbfbfa;--fg:#1b1b1f;--muted:#6b6b73;--line:#e6e4df;--card:#fff;--accent:#0a84ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0e0e10;--fg:#f2f2f4;--muted:#9d9da6;--line:#2a2a2e;--card:#171719;--accent:#4aa3ff}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.72 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:34px 22px 64px}
+.brand{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+h1{font-size:28px;line-height:1.28;margin:14px 0 8px;letter-spacing:-.02em}
+h2{font-size:17px;margin:30px 0 8px}
+h3{font-size:15px;margin:18px 0 4px}
+p{margin:9px 0}ul{margin:8px 0;padding-left:20px}li{margin:5px 0}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.lede{color:var(--muted);margin:0 0 22px}
+.lang{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 26px}
+.lang button{font:inherit;font-size:13px;padding:6px 13px;border-radius:999px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin:18px 0}
+.grid{display:grid;gap:10px}
+.row{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 18px;color:inherit;text-decoration:none}
+.row:hover{text-decoration:none;border-color:var(--accent)}
+.row strong{display:block;margin-bottom:4px}.row span{color:var(--muted);font-size:13px}
+.foot{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="/">Homeframe</a>
+  <div class="lang" role="group" aria-label="语言 / Language">
+    <button type="button" data-lang="zh-Hans" aria-pressed="true">简体中文</button>
+    <button type="button" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+    <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+    <button type="button" data-lang="fr" aria-pressed="false">Français</button>
+    <button type="button" data-lang="es" aria-pressed="false">Español</button>
+  </div>
+  <article id="doc-zh-Hans" lang="zh-Hans" >
+    <h1>时光框：智能显示屏</h1>
+    <p class="lede">数码相框 · 时钟常亮 · 音乐与家庭控制</p>
+    <div class="card">本站是个人开发者对 Homeframe / 时光框 的功能说明、技术支持与隐私政策页面。</div>
+    <div class="grid">
+      <div class="row"><strong>照片</strong><span>一个或多个相册按时间轮播；淡入淡出、直接切换、缓慢推近。默认只读本机照片。</span></div>
+      <div class="row"><strong>时钟</strong><span>数字、指针、纹理、萌宠与有趣小物；表盘可拖动、缩放、调透明度。</span></div>
+      <div class="row"><strong>家庭控制</strong><span>场景、开关、插座、灯、窗帘、风扇、空调；首页显示或分屏显示。</span></div>
+      <div class="row"><strong>屏幕与信息</strong><span>定时常亮、夜间调暗、全屏模式、日程生日、天气、室内温湿度与番茄钟。</span></div>
+      <div class="row"><strong>隐私</strong><span>无需账号，没有广告。照片、家庭数据及可选联网功能见隐私政策。</span></div>
+    </div>
+  </article>
+  <article id="doc-zh-Hant" lang="zh-Hant" hidden>
+    <h1>時光框：智慧顯示屏</h1>
+    <p class="lede">數位相框 · 時鐘常亮 · 音樂與家庭控制</p>
+    <div class="card">本站是個人開發者對 Homeframe / 時光框 的功能說明、技術支援與隱私權政策頁面。</div>
+    <div class="grid">
+      <div class="row"><strong>照片</strong><span>一個或多個相簿按時間輪播；淡入淡出、直接切換、緩慢推近。預設只讀取本機照片。</span></div>
+      <div class="row"><strong>時鐘</strong><span>數字、指針、紋理、萌寵與有趣小物；錶盤可拖動、縮放、調整透明度。</span></div>
+      <div class="row"><strong>家庭控制</strong><span>場景、開關、插座、燈、窗簾、風扇、空調；首頁顯示或分割畫面顯示。</span></div>
+      <div class="row"><strong>螢幕與資訊</strong><span>定時恆亮、夜間調暗、全螢幕、行程生日、天氣、室內溫濕度與番茄鐘。</span></div>
+      <div class="row"><strong>隱私權</strong><span>無需帳號，沒有廣告。照片、家庭資料及選擇性網路功能見隱私權政策。</span></div>
+    </div>
+  </article>
+  <article id="doc-en" lang="en" hidden>
+    <h1>Homeframe: Smart Display</h1>
+    <p class="lede">Always-on clock, photos & home</p>
+    <div class="card">A personal developer site for Homeframe feature notes, support and privacy information.</div>
+    <div class="grid">
+      <div class="row"><strong>Photos</strong><span>One album or many; crossfade, cut or slow zoom. Reads on-device photos by default.</span></div>
+      <div class="row"><strong>Clocks</strong><span>Digits, analog hands, textures, pets and playful objects. Drag, resize and fade the clock.</span></div>
+      <div class="row"><strong>Home</strong><span>Scenes, switches, outlets, lights, blinds, fans and air conditioners. Home or split display.</span></div>
+      <div class="row"><strong>Screen & info</strong><span>Scheduled always-on, night dimming, full screen, calendar, weather, indoor climate and focus timer.</span></div>
+      <div class="row"><strong>Privacy</strong><span>No account, no ads. See the privacy policy for photos, home data and optional network features.</span></div>
+    </div>
+  </article>
+  <article id="doc-ja" lang="ja" hidden>
+    <h1>Homeframe：スマートディスプレイ</h1>
+    <p class="lede">時計・写真・ホーム・音楽</p>
+    <div class="card">これは個人開発者による Homeframe の機能説明、サポート、プライバシー情報のページです。</div>
+    <div class="grid">
+      <div class="row"><strong>写真</strong><span>アルバムを時間順に再生。クロスフェード、カット、ゆっくりズーム。初期設定では端末内の写真のみ。</span></div>
+      <div class="row"><strong>時計</strong><span>数字、アナログ、テクスチャ、ペット、小物の文字盤。ドラッグ、拡大縮小、透明度変更に対応。</span></div>
+      <div class="row"><strong>家電</strong><span>シーン、スイッチ、コンセント、照明、カーテン、ファン、エアコン。ホーム表示と分割表示。</span></div>
+      <div class="row"><strong>画面と情報</strong><span>定時常時点灯、夜間調光、全画面、カレンダー、天気、室内環境、集中タイマー。</span></div>
+      <div class="row"><strong>プライバシー</strong><span>アカウント不要、広告なし。写真とホームデータ、任意の通信機能はプライバシーポリシーを参照。</span></div>
+    </div>
+  </article>
+  <article id="doc-fr" lang="fr" hidden>
+    <h1>Homeframe : écran connecté</h1>
+    <p class="lede">Horloge, photos et domotique</p>
+    <div class="card">Site personnel d’un développeur : fonctions, assistance et confidentialité de Homeframe.</div>
+    <div class="grid">
+      <div class="row"><strong>Photos</strong><span>Un ou plusieurs albums, fondu, coupe ou zoom lent. Lit les photos de l’appareil par défaut.</span></div>
+      <div class="row"><strong>Horloges</strong><span>Chiffres, aiguilles, textures, animaux et objets. Déplacez, redimensionnez et estompez l’horloge.</span></div>
+      <div class="row"><strong>Maison</strong><span>Scènes, interrupteurs, prises, lampes, stores, ventilateurs et climatiseurs. Affichage accueil ou scindé.</span></div>
+      <div class="row"><strong>Écran et infos</strong><span>Allumage programmé, attenuation nocturne, plein écran, calendrier, météo, climat intérieur et minuteur.</span></div>
+      <div class="row"><strong>Confidentialité</strong><span>Sans compte, sans publicité. Voir la politique pour photos, données maison et fonctions réseau optionnelles.</span></div>
+    </div>
+  </article>
+  <article id="doc-es" lang="es" hidden>
+    <h1>Homeframe: Smart Display</h1>
+    <p class="lede">Reloj, fotos, hogar y música</p>
+    <div class="card">Sitio personal del desarrollador: funciones, soporte y privacidad de Homeframe.</div>
+    <div class="grid">
+      <div class="row"><strong>Fotos</strong><span>Uno o varios álbumes, fundido, corte o zoom lento. Lee fotos del dispositivo por defecto.</span></div>
+      <div class="row"><strong>Relojes</strong><span>Dígitos, agujas, texturas, mascotas y objetos. Mueve, escala y difumina el reloj.</span></div>
+      <div class="row"><strong>Hogar</strong><span>Escenas, interruptores, enchufes, lámparas, persianas, ventiladores y aire acondicionado. Vista inicio o dividida.</span></div>
+      <div class="row"><strong>Pantalla e info</strong><span>Encendido programado, atenuación nocturna, pantalla completa, calendario, tiempo, clima interior y temporizador.</span></div>
+      <div class="row"><strong>Privacidad</strong><span>Sin cuenta, sin anuncios. Consulta la política para fotos, datos del hogar y funciones de red opcionales.</span></div>
+    </div>
+  </article>
+  <p class="foot">
+    <a href="/">时光框功能介绍 / Features</a> ·
+    <a href="/privacy/">隐私政策 / Privacy</a> ·
+    <a href="/support/">技术支持 / Support</a> ·
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款 / Terms</a>
+    <br>津ICP备2026019836号-1 · <a href="https://beian.miit.gov.cn" rel="nofollow">工信部备案查询</a>
+  </p>
+</div>
+<script>(function(){
+  var buttons=document.querySelectorAll('.lang button');
+  var docs={};['zh-Hans','zh-Hant','en','ja','fr','es'].forEach(function(k){docs[k]=document.getElementById('doc-'+k);});
+  function show(lang){
+    Object.keys(docs).forEach(function(k){docs[k].hidden=(k!==lang);});
+    buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===lang));});
+    document.documentElement.lang=lang;
+    try{localStorage.setItem('homeframe.lang',lang);}catch(e){}
+  }
+  buttons.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.lang);});});
+  var saved=null;try{saved=localStorage.getItem('homeframe.lang');}catch(e){}
+  show(saved&&docs[saved]?saved:(navigator.language||'zh').indexOf('zh')===0?'zh-Hans':'en');
+})();</script>
+</body>
+</html>
