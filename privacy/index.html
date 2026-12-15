@@ -10,7 +10,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隐私政策 · Privacy Policy — Homeframe</title>
-<meta name="description" content="Homeframe 隐私政策：照片、日历、家庭数据留在本机；iCloud 同步为纯手动。">
+<meta name="description" content="Homeframe 隐私政策：照片、日历、家庭数据留在本机；另会收到匿名使用事件与崩溃报告。">
 <style>
   :root{
     --bg:#fbfbfa; --fg:#1b1b1f; --muted:#6b6b73; --line:#e6e4df;
@@ -58,7 +58,7 @@
 </head>
 <body>
 <div class="wrap">
-  <header><a class="brand" href="/">Homeframe</a></header>
+  <header><span class="brand">Homeframe</span></header>
   <div class="lang" role="group" aria-label="语言 / Language">
     <button type="button" data-lang="zh-Hans" aria-pressed="true">简体中文</button>
     <button type="button" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
@@ -70,17 +70,18 @@
   <!-- 简体中文 -->
   <article id="doc-zh-Hans" lang="zh-Hans">
     <h1>隐私政策</h1>
-    <p class="meta">生效日期：2026 年 12 月 1 日 · 版本 1.0</p>
+    <p class="meta">生效日期：2026 年 12 月 9 日 · 版本 1.1</p>
     <div class="lede"><strong>一句话版本</strong>
-      Homeframe 是一台相框。你的照片、日历和家庭数据都只待在这台 iPhone 或 iPad 上：不上传、不收集、不追踪，也没有广告和第三方统计。</div>
+      Homeframe 是一台相框。你的照片、日历和家庭数据都留在这台 iPhone 或 iPad 上，不上传、不追踪，也没有广告。我们会收到匿名使用事件和崩溃报告，用来修复问题和改进功能，其中不含照片和个人内容。</div>
     <h2>1. 我们是谁</h2>
     <p>Homeframe（中文名「时光框」）由一名个人开发者独立开发与运营（下称「我们」）。本政策说明 Homeframe iOS / iPadOS 应用如何处理你的信息。</p>
-    <p>我们不在任何服务器上存储你的个人信息，因为本应用没有自己的服务器、数据库或账号系统。</p>
-    <h2>2. 我们不收集什么</h2>
-    <ul><li>不收集你的姓名、手机号、邮箱、通讯录或位置信息。</li>
-      <li>不上传、不备份、不读取你的照片内容。照片只在你的设备上被解码并显示。</li>
-      <li>不使用任何广告 SDK、统计 SDK 或崩溃上报服务，也没有 IDFA 等设备追踪标识。</li>
-      <li>不做用户画像、不做行为分析、不向第三方出售或共享任何数据。</li></ul>
+    <p>我们不存储你的个人信息：本应用没有账号系统，也没有我们自己的数据库。我们收到的只有匿名使用事件与崩溃报告，见第 4 节。</p>
+    <h2>2. 我们收集什么、不收集什么</h2>
+    <ul><li>照片、相册名称、日程、生日、家庭设备名称：只在这台设备上使用，不上报，也不进入崩溃报告。城市与坐标怎么用，见 5.1 和 5.2。</li>
+      <li>不使用广告 SDK，没有 IDFA 等用于跨 App 追踪你的标识，也不做用户画像。</li>
+      <li>我们收到的只有两类：匿名使用事件和崩溃报告。它们不关联你的身份，不用于广告或追踪。</li>
+      <li>本应用没有账号，这些信息无法对应到具体的人。</li>
+      <li>不向第三方出售或共享数据。</li></ul>
     <h2>3. 仅在本机处理的数据</h2>
     <table><tr><th>数据</th><th>用途</th><th>存放位置</th></tr>
       <tr><td>照片库</td><td>按你选定的相册轮播显示照片</td><td>你的设备（系统照片库）</td></tr>
@@ -88,67 +89,75 @@
       <tr><td>日历与生日</td><td>在首页角落显示今天的日程</td><td>你的设备（系统日历）</td></tr>
       <tr><td>家庭数据</td><td>显示室内温湿度、执行你点选的场景</td><td>你的设备与家庭中枢（局域网）</td></tr>
       <tr><td>应用设置</td><td>记住表盘、布局、角标开关等偏好</td><td>你的设备（本应用沙盒）</td></tr></table>
-    <p>以上数据均不会离开你的设备，除非你在第 4、5 节主动开启对应功能。</p>
-    <h2>4. 需要联网的三项可选功能</h2>
-    <p>天气默认开启，使用预设城市，不申请定位权限；照片拍摄地点在首次解锁 Pro 后默认开启；iCloud 设置同步默认关闭。三项都可在设置里关闭；全部关闭后本应用不发出任何网络请求。天气角标为免费功能；照片拍摄地点与 iCloud 同步属于 Pro 功能。</p>
-    <h3>4.1 天气（可选，免费）</h3>
+    <p>这些数据只在这台设备上使用，不会上报，也不会进入崩溃报告。照片自带的拍摄地点见 5.2。</p>
+    <h2>4. 使用事件与崩溃报告</h2>
+    <p>这一节说的内容不需要你开启任何东西：装上就有，目前也没有关闭开关。</p>
+    <ul><li><strong>使用事件</strong>只覆盖三件事：相框是否开始展示（每天最多一次）、付费墙是否被打开、购买流程走到哪一步。你在 App 里点过的其他地方不会被记录。</li>
+      <li><strong>崩溃报告</strong>在 App 意外退出时生成，包含出错位置、机型、系统版本和 App 版本。</li>
+      <li>两者都不包含照片、相册名称、日程、家庭设备名称、城市和坐标，也不包含你输入的文字。它们不关联你的身份，不用于广告或追踪；其中的设备标识只用来区分不同的安装。</li>
+      <li>这些记录存放在我们选用的统计与崩溃服务上，不会自动删除，只有我们手动清理时才会删掉。购买完成或恢复购买时，还会发送一条不含姓名、Apple ID 或支付信息的核验记录（见第 6 节）。</li>
+      <li>目前没有关闭这项上报的开关。卸载 App 会停止之后的上报，已经发出的记录无法撤回。</li></ul>
+    <h2>5. 你主动开启后才会联网的功能</h2>
+    <p>这三项功能<strong>默认关闭</strong>，只有你主动打开才会生效，也都可以随时关掉。第 4 节的使用事件和崩溃报告不属于这里。天气角标为免费功能；照片拍摄地点与 iCloud 同步属于 Pro 功能。</p>
+    <h3>5.1 天气（可选，免费）</h3>
     <p>打开后，应用用<strong>设备当前所在位置</strong>（或你在设置里手动指定的城市）的坐标，向 Apple 的 WeatherKit 请求当前温度与当天的日出日落时间，显示在角标上或用于夜间调暗。</p>
-    <ul><li>位置只用来换这一次天气查询：<strong>不保存坐标、不记录轨迹、不随照片或设置同步</strong>。首次开启天气时系统会弹一次定位授权，拒绝后不再反复请求；你也可以在设置里手动选择城市，此时完全不使用定位。</li>
+    <ul><li>打开天气后，应用会向系统请求定位，用来取当前温度和当天的日出日落。你也可以在设置里手动选择城市，此时完全不使用定位。</li>
       <li>每 15 分钟最多请求一次，且只在应用处于前台时刷新。</li>
       <li>无网络、未授权或请求失败时不显示占位、不弹提示，安静地保留上次成功的数据。</li>
       <li>天气数据由 Apple 提供，遵循 <a href="https://www.apple.com/legal/privacy/">Apple 的隐私政策</a>；角标下方标注了数据来源。</li>
       <li>关闭方式：设置 → 天气 → 显示天气角标 → 关；若同时开启了「跟随日出日落」，也请一并切回「自定义时段」。</li></ul>
-    <h3>4.2 照片拍摄地点（可选）</h3>
+    <h3>5.2 照片拍摄地点（可选）</h3>
     <p>打开后，应用会读取当前这张照片自带的 GPS 坐标，交给 Apple 的地图服务（CLGeocoder）换取「城市 · 区」这样的地名，显示在照片角标上。</p>
     <ul><li>只有正在显示的那一张照片会被解析，其他照片不会被解析或预取。</li>
       <li>坐标在发送前会先取整到约 2 公里，减少精度，也减少请求次数。</li>
       <li>换回的地名仅缓存在你的设备上；我们不会收到、也不会保存这个坐标或地名。</li>
       <li>坐标交由 Apple 处理，适用 <a href="https://www.apple.com/legal/privacy/">Apple 的隐私政策</a>。关闭本项即可停止该请求。</li>
       <li>本功能不需要「定位」权限：坐标来自照片文件，不是设备的实时位置。</li></ul>
-    <h3>4.3 iCloud 设置同步（可选）</h3>
+    <h3>5.3 iCloud 设置同步（可选）</h3>
     <p>打开后，应用通过 Apple 的 iCloud 键值存储，在你自己的多台设备之间同步设置项（表盘样式、控件布局、角标开关等）。<strong>同步只由用户手动触发</strong>：只有你在设置页点「上传本机设置」或「用云端设置覆盖本机」时才传送数据。</p>
     <ul><li><strong>上传是本机到云端、覆盖是云端到本机，每次只做一个方向。</strong>启动或修改设置时都不会自动同步。</li>
       <li>HomeKit 控件还会同步一份用于跨设备匹配的稳定标识（家庭名、房间名、名称、类型，以及所选控件的构成能力），不含设备 UUID 或状态值。</li>
       <li><strong>不同步照片、相册内容、日程或家庭设备状态。</strong></li>
       <li>数据存放在你自己的 iCloud 账号中，我们无法访问、无法读取，也无从导出。</li>
       <li>关闭方式：设置 → iCloud 同步 → 关；已同步的数据可在系统「设置 → Apple 账户 → iCloud → 管理账户储存空间」中删除。</li></ul>
-    <h2>5. 购买与订阅</h2>
-    <p>Pro 的订阅与买断均通过 Apple 的 App 内购买完成。支付信息（银行卡、账单地址等）由 Apple 处理，我们不会接触，也拿不到你的姓名或支付凭证。我们只能看到 Apple 提供的匿名化交易凭据，用于判断你的 Pro 权益是否有效。</p>
-    <h2>6. 系统权限</h2>
+    <h2>6. 购买与订阅</h2>
+    <p>Pro 的订阅与买断均通过 Apple 的 App 内购买完成。支付信息（银行卡、账单地址等）由 Apple 处理，我们不会接触，也拿不到你的姓名或支付凭证。我们只能看到 Apple 提供的匿名化交易凭据，用于判断你的 Pro 权益是否有效。购买完成或恢复购买时，App 还会发送一条不含姓名、Apple ID 或支付信息的核验记录，用途同上。</p>
+    <h2>7. 系统权限</h2>
     <table><tr><th>权限</th><th>用途</th><th>拒绝后</th></tr>
       <tr><td>照片</td><td>读取你选择的相册用于轮播</td><td>无法显示照片，其余功能正常</td></tr>
       <tr><td>日历</td><td>读取今天的日程与生日</td><td>不显示日程角标</td></tr>
       <tr><td>家庭（HomeKit）</td><td>读取温湿度、执行场景</td><td>不显示温湿度，不能控制设备</td></tr>
-      <tr><td>定位（使用期间）</td><td>取当前城市的天气与日出日落；坐标用完即弃</td><td>天气角标不显示，可在设置里手动选城市</td></tr></table>
+      <tr><td>定位（使用期间）</td><td>取当前城市的天气与日出日落</td><td>天气角标不显示，可在设置里手动选城市</td></tr></table>
     <p>本应用不申请相机、麦克风、通讯录、健康等权限。</p>
-    <h2>7. 数据保留与删除</h2>
-    <p>所有数据都在你的设备上（以及你自愿开启时的 iCloud 中）。删除本应用即删除本机全部数据；iCloud 中的设置项按第 4.3 节的方式删除。由于我们没有服务器，无需也无法为你执行「服务器端删除」。</p>
-    <h2>8. 儿童</h2>
+    <h2>8. 数据保留与删除</h2>
+    <p>删除本应用即删除本机全部数据；iCloud 中的设置项按第 5.3 节的方式删除。第 4 节的使用事件与崩溃报告存放在我们选用的服务上，不会自动删除，只有我们手动清理时才会删掉；它们不关联到你，我们无法从中找到你的记录。</p>
+    <h2>9. 儿童</h2>
     <p>本应用不面向 13 岁以下儿童，也不会有意收集儿童的个人信息。若不慎涉及，请联系我们，我们会协助你彻底清除本机数据。</p>
-    <h2>9. 你的权利</h2>
-    <p>依据《中华人民共和国个人信息保护法》及你所在地区的法律，你有权访问、更正、删除你的个人信息，或撤回同意。由于本应用不向开发者传输个人信息，这些操作基本都可以在设备上直接完成（关闭功能开关、删除应用）。若你仍有疑问，可通过文末邮箱联系我们。</p>
-    <h2>10. 政策变更</h2>
+    <h2>10. 你的权利</h2>
+    <p>依据《中华人民共和国个人信息保护法》及你所在地区的法律，你有权访问、更正、删除你的个人信息，或撤回同意。你的照片、日历和家庭数据不向开发者传输，这些操作基本都可以在设备上直接完成（关闭功能开关、删除应用）。第 4 节的匿名数据不含任何标识你身份的信息，我们无法定位到你的记录，也就无法代为查询或删除。若你仍有疑问，可通过文末邮箱联系我们。</p>
+    <h2>11. 政策变更</h2>
     <p>若未来版本新增需要联网的功能，我们会在本页更新本政策并修改「生效日期」，同时在应用内说明。继续使用即视为接受更新后的政策。</p>
-    <h2>11. 关于本页面</h2>
+    <h2>12. 关于本页面</h2>
     <p>本页为静态网页，不使用 Cookie，不加载第三方脚本、字体或统计代码。</p>
-    <h2>12. 联系我们</h2>
+    <h2>13. 联系我们</h2>
     <p>邮箱：<a href="mailto:709816845@qq.com">709816845@qq.com</a>（我们通常在 3 个工作日内回复）</p>
   </article>
 
   <!-- 繁體中文 -->
   <article id="doc-zh-Hant" lang="zh-Hant" hidden>
     <h1>隱私權政策</h1>
-    <p class="meta">生效日期：2026 年 12 月 1 日 · 版本 1.0</p>
+    <p class="meta">生效日期：2026 年 12 月 9 日 · 版本 1.1</p>
     <div class="lede"><strong>一句話版本</strong>
-      Homeframe 是一臺相框。你的照片、行事曆和家庭資料都只待在這臺 iPhone 或 iPad 上：不上傳、不收集、不追蹤，也沒有廣告和第三方統計。</div>
+      Homeframe 是一臺相框。你的照片、行事曆和家庭資料都留在這臺 iPhone 或 iPad 上，不上傳、不追蹤，也沒有廣告。我們會收到匿名使用事件和崩潰報告，用來修復問題和改進功能，其中不含照片和個人內容。</div>
     <h2>1. 我們是誰</h2>
     <p>Homeframe（中文名「時光框」）由一名個人開發者獨立開發與運營（下稱「我們」）。本政策說明 Homeframe iOS / iPadOS 應用如何處理你的資訊。</p>
-    <p>我們不在任何伺服器上儲存你的個人資訊，因為本應用沒有自己的伺服器、資料庫或帳號系統。</p>
-    <h2>2. 我們不收集什麼</h2>
-    <ul><li>不收集你的姓名、手機號、郵箱、通訊錄或位置資訊。</li>
-      <li>不上傳、不備份、不讀取你的照片內容。照片只在你的裝置上被解碼並顯示。</li>
-      <li>不使用任何廣告 SDK、統計 SDK 或崩潰上報服務，也沒有 IDFA 等裝置追蹤標識。</li>
-      <li>不做使用者畫像、不做行為分析、不向第三方出售或共享任何資料。</li></ul>
+    <p>我們不儲存你的個人資訊：本應用沒有帳號系統，也沒有我們自己的資料庫。我們收到的只有匿名使用事件與崩潰報告，見第 4 節。</p>
+    <h2>2. 我們收集什麼、不收集什麼</h2>
+    <ul><li>照片、相簿名稱、行程、生日、家庭裝置名稱：只在你的裝置上使用，不上報，也不會進入崩潰報告。城市與座標怎麼用，見 5.1 和 5.2。</li>
+      <li>不使用廣告 SDK，沒有 IDFA 等用於跨 App 追蹤你的標識，也不做使用者畫像。</li>
+      <li>我們收到的只有兩類：匿名使用事件和崩潰報告。它們不關聯你的身份，不用於廣告或追蹤。</li>
+      <li>本應用沒有帳號，這些資訊無法對應到具體的人。</li>
+      <li>不向第三方出售或共享資料。</li></ul>
     <h2>3. 僅在本機處理的資料</h2>
     <table><tr><th>資料</th><th>用途</th><th>存放位置</th></tr>
       <tr><td>照片庫</td><td>按你選定的相簿輪播顯示照片</td><td>你的裝置（系統照片庫）</td></tr>
@@ -156,67 +165,75 @@
       <tr><td>行事曆與生日</td><td>在首頁角落顯示今天的行程</td><td>你的裝置（系統行事曆）</td></tr>
       <tr><td>家庭資料</td><td>顯示室內溫溼度、執行你點選的場景</td><td>你的裝置與家庭中樞（區域網）</td></tr>
       <tr><td>應用設定</td><td>記住錶盤、佈局、角標開關等偏好</td><td>你的裝置（本應用沙盒）</td></tr></table>
-    <p>以上資料均不會離開你的裝置，除非你在第 4、5 節主動開啟對應功能。</p>
-    <h2>4. 需要聯網的三項可選功能</h2>
-    <p>天氣預設開啟，使用預設城市，不申請定位權限；照片拍攝地點在首次解鎖 Pro 後預設開啟；iCloud 設定同步預設關閉。三項都可在設定裡關閉；全部關閉後本應用不發出任何網路請求。天氣角標為免費功能；照片拍攝地點與 iCloud 同步屬於 Pro 功能。</p>
-    <h3>4.1 天氣（可選，免費）</h3>
+    <p>這些資料只在你的裝置上使用，不會上報，也不會進入崩潰報告。照片自帶的拍攝地點見 5.2。</p>
+    <h2>4. 使用事件與崩潰報告</h2>
+    <p>這一節說的內容不需要你開啟任何東西：裝上就有，目前也沒有關閉開關。</p>
+    <ul><li><strong>使用事件</strong>只覆蓋三件事：相框是否開始展示（每天最多一次）、付費牆是否被打開、購買流程走到哪一步。你在 App 裡點過的其他地方不會被記錄。</li>
+      <li><strong>崩潰報告</strong>在 App 意外結束時產生，包含出錯位置、機型、系統版本和 App 版本。</li>
+      <li>兩者都不包含照片、相簿名稱、行程、家庭裝置名稱、城市和座標，也不包含你輸入的文字。它們不關聯你的身份，不用於廣告或追蹤；其中的裝置標識只用來區分不同的安裝。</li>
+      <li>這些記錄存放在我們選用的統計與崩潰服務上，不會自動刪除，只有我們手動清理時才會刪除。購買完成或恢復購買時，還會傳送一條不含姓名、Apple ID 或支付資訊的核驗記錄（見第 6 節）。</li>
+      <li>目前沒有關閉這項上報的開關。解除安裝 App 會停止之後的上報，已經發出的記錄無法撤回。</li></ul>
+    <h2>5. 你主動開啟後才會聯網的功能</h2>
+    <p>這三項功能<strong>預設關閉</strong>，只有你主動開啟才會生效，也都可以隨時關掉。第 4 節的使用事件和崩潰報告不屬於這裡。天氣角標為免費功能；照片拍攝地點與 iCloud 同步屬於 Pro 功能。</p>
+    <h3>5.1 天氣（可選，免費）</h3>
     <p>開啟後，應用用<strong>裝置當前所在位置</strong>（或你在設定裡手動指定的城市）的座標，向 Apple 的 WeatherKit 請求當前溫度與當天的日出日落時間，顯示在角標上或用於夜間調暗。</p>
-    <ul><li>位置只用來換這一次天氣查詢：<strong>不儲存座標、不記錄軌跡、不隨照片或設定同步</strong>。首次開啟天氣時系統會彈一次定位授權，拒絕後不再反覆請求；你也可以在設定裡手動選擇城市，此時完全不使用定位。</li>
+    <ul><li>開啟天氣後，應用會向系統請求定位，用來取得當前溫度與當天的日出日落。你也可以在設定裡手動選擇城市，此時完全不使用定位。</li>
       <li>每 15 分鐘最多請求一次，且只在應用處於前臺時重新整理。</li>
       <li>無網路、未授權或請求失敗時不顯示佔位、不彈提示，安靜地保留上次成功的資料。</li>
       <li>天氣資料由 Apple 提供，遵循 <a href="https://www.apple.com/legal/privacy/">Apple 的隱私權政策</a>；角標下方標註了資料來源。</li>
       <li>關閉方式：設定 → 天氣 → 顯示天氣角標 → 關；若同時開啟了「跟隨日出日落」，也請一併切回「自定義時段」。</li></ul>
-    <h3>4.2 照片拍攝地點（可選）</h3>
+    <h3>5.2 照片拍攝地點（可選）</h3>
     <p>開啟後，應用會讀取當前這張照片自帶的 GPS 座標，交給 Apple 的地圖服務（CLGeocoder）換取「城市 · 區」這樣的地名，顯示在照片角標上。</p>
     <ul><li>只有正在顯示的那一張照片會被解析，其他照片不會被解析或預取。</li>
       <li>座標在傳送前會先取整到約 2 公里，減少精度，也減少請求次數。</li>
       <li>換回的地名僅快取在你的裝置上；我們不會收到、也不會儲存這個座標或地名。</li>
       <li>座標交由 Apple 處理，適用 <a href="https://www.apple.com/legal/privacy/">Apple 的隱私權政策</a>。關閉本項即可停止該請求。</li>
       <li>本功能不需要「定位」權限：座標來自照片檔案，不是裝置的實時位置。</li></ul>
-    <h3>4.3 iCloud 設定同步（可選）</h3>
+    <h3>5.3 iCloud 設定同步（可選）</h3>
     <p>開啟後，應用透過 Apple 的 iCloud 鍵值儲存，在你自己的多臺裝置之間同步設定項（錶盤樣式、控制項佈局、角標開關等）。<strong>同步只由使用者手動觸發</strong>：只有你在設定頁點「上傳本機設定」或「用雲端設定覆蓋本機」時才傳送資料。</p>
     <ul><li><strong>上傳是本機到雲端、覆蓋是雲端到本機，每次只做一個方向。</strong>啟動或修改設定時都不會自動同步。</li>
       <li>HomeKit 控制項還會同步一份用於跨裝置匹配的穩定標識（家庭名、房間名、名稱、型別，以及所選控制項的構成能力），不含裝置 UUID 或狀態值。</li>
       <li><strong>不同步照片、相簿內容、行程或家庭裝置狀態。</strong></li>
       <li>資料存放在你自己的 iCloud 帳號中，我們無法存取、無法讀取，也無從匯出。</li>
       <li>關閉方式：設定 → iCloud 同步 → 關；已同步的資料可在系統「設定 → Apple 帳戶 → iCloud → 管理帳戶儲存空間」中刪除。</li></ul>
-    <h2>5. 購買與訂閱</h2>
+    <h2>6. 購買與訂閱</h2>
     <p>Pro 的訂閱與買斷均透過 Apple 的 App 內購買完成。支付資訊（銀行卡、賬單地址等）由 Apple 處理，我們不會接觸，也拿不到你的姓名或支付憑證。我們只能看到 Apple 提供的匿名化交易憑據，用於判斷你的 Pro 權益是否有效。</p>
-    <h2>6. 系統權限</h2>
+    <h2>7. 系統權限</h2>
     <table><tr><th>權限</th><th>用途</th><th>拒絕後</th></tr>
       <tr><td>照片</td><td>讀取你選擇的相簿用於輪播</td><td>無法顯示照片，其餘功能正常</td></tr>
       <tr><td>行事曆</td><td>讀取今天的行程與生日</td><td>不顯示行程角標</td></tr>
       <tr><td>家庭（HomeKit）</td><td>讀取溫溼度、執行場景</td><td>不顯示溫溼度，不能控制裝置</td></tr>
-      <tr><td>定位（使用期間）</td><td>取當前城市的天氣與日出日落；座標用完即棄</td><td>天氣角標不顯示，可在設定裡手動選城市</td></tr></table>
+      <tr><td>定位（使用期間）</td><td>取當前城市的天氣與日出日落</td><td>天氣角標不顯示，可在設定裡手動選城市</td></tr></table>
     <p>本應用不申請相機、麥克風、通訊錄、健康等權限。</p>
-    <h2>7. 資料保留與刪除</h2>
-    <p>所有資料都在你的裝置上（以及你自願開啟時的 iCloud 中）。刪除本應用即刪除本機全部資料；iCloud 中的設定項按第 4.3 節的方式刪除。由於我們沒有伺服器，無需也無法為你執行「伺服器端刪除」。</p>
-    <h2>8. 兒童</h2>
+    <h2>8. 資料保留與刪除</h2>
+    <p>刪除本應用即刪除本機全部資料；iCloud 中的設定項按第 5.3 節的方式刪除。第 4 節的使用事件與崩潰報告存放在我們選用的服務上，不會自動刪除，只有我們手動清理時才會刪除；它們不關聯到你，我們無法從中找到你的記錄。</p>
+    <h2>9. 兒童</h2>
     <p>本應用不面向 13 歲以下兒童，也不會有意收集兒童的個人資訊。若不慎涉及，請聯絡我們，我們會協助你徹底清除本機資料。</p>
-    <h2>9. 你的權利</h2>
-    <p>依據《中華人民共和國個人資訊保護法》及你所在地區的法律，你有權存取、更正、刪除你的個人資訊，或撤回同意。由於本應用不向開發者傳輸個人資訊，這些操作基本都可以在裝置上直接完成（關閉功能開關、刪除應用）。若你仍有疑問，可透過文末郵箱聯絡我們。</p>
-    <h2>10. 政策變更</h2>
+    <h2>10. 你的權利</h2>
+    <p>依據《中華人民共和國個人資訊保護法》及你所在地區的法律，你有權存取、更正、刪除你的個人資訊，或撤回同意。你的照片、行事曆和家庭資料不向開發者傳輸，這些操作基本都可以在裝置上直接完成（關閉功能開關、刪除應用）。第 4 節的匿名資料不含任何標識你身份的資訊，我們無法定位到你的記錄，也就無法代為查詢或刪除。若你仍有疑問，可透過文末郵箱聯絡我們。</p>
+    <h2>11. 政策變更</h2>
     <p>若未來版本新增需要聯網的功能，我們會在本頁更新本政策並修改「生效日期」，同時在應用內說明。繼續使用即視為接受更新後的政策。</p>
-    <h2>11. 關於本頁面</h2>
+    <h2>12. 關於本頁面</h2>
     <p>本頁為靜態網頁，不使用 Cookie，不載入第三方指令碼、字型或統計程式碼。</p>
-    <h2>12. 聯絡我們</h2>
+    <h2>13. 聯絡我們</h2>
     <p>郵箱：<a href="mailto:709816845@qq.com">709816845@qq.com</a>（我們通常在 3 個工作日內回覆）</p>
   </article>
 
   <!-- English -->
   <article id="doc-en" lang="en" hidden>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective December 1, 2026 · Version 1.0</p>
+    <p class="meta">Effective December 9, 2026 · Version 1.1</p>
     <div class="lede"><strong>The short version</strong>
-      Homeframe is a picture frame. Your photos, calendar and home data stay on your iPhone or iPad: nothing is uploaded, collected or tracked. No ads, no third-party analytics.</div>
+      Homeframe is a picture frame. Your photos, calendar and home data stay on this iPhone or iPad: nothing is uploaded or tracked, and there are no ads. What we do receive is anonymous usage events and crash reports, used to fix problems and improve the app; they never include your photos or personal content.</div>
     <h2>1. Who we are</h2>
     <p>Homeframe is designed and published by an individual developer ("we", "us"). This policy explains how the Homeframe app for iOS and iPadOS handles your information.</p>
-    <p>We do not store your personal information on any server, because this app has no server, no database and no account system.</p>
-    <h2>2. What we do not collect</h2>
-    <ul><li>No names, phone numbers, email addresses, contacts or location data.</li>
-      <li>No photo content is uploaded, backed up or read by us. Photos are decoded and displayed only on your device.</li>
-      <li>No advertising SDK, analytics SDK or crash reporting service, and no device identifiers such as IDFA.</li>
-      <li>No profiling, no behavioural analysis, and no selling or sharing of data with third parties.</li></ul>
+    <p>We do not store your personal information: the app has no account system and no database of ours. What we receive is only the anonymous usage events and crash reports described in section 4.</p>
+    <h2>2. What we collect, and what we don't</h2>
+    <ul><li>Photos, album names, calendar events, birthdays and home device names are used only on this device. They are never reported and never included in a crash report. Cities and coordinates are covered in 5.1 and 5.2.</li>
+      <li>No advertising SDK, no IDFA or other identifier used to track you across apps, and no profiling.</li>
+      <li>What we receive is two things only: anonymous usage events and crash reports. Neither is linked to your identity, and neither is used for advertising or tracking.</li>
+      <li>The app has no account, so this information cannot be tied to a specific person.</li>
+      <li>We do not sell or share data with third parties.</li></ul>
     <h2>3. Data processed only on your device</h2>
     <table><tr><th>Data</th><th>Purpose</th><th>Where it lives</th></tr>
       <tr><td>Photo library</td><td>Show photos from the albums you selected</td><td>Your device (system photo library)</td></tr>
@@ -224,67 +241,75 @@
       <tr><td>Calendar and birthdays</td><td>Show today's events in a corner badge</td><td>Your device (system calendar)</td></tr>
       <tr><td>Home data</td><td>Show indoor temperature/humidity, run scenes you tap</td><td>Your device and home hub (local network)</td></tr>
       <tr><td>App settings</td><td>Remember clock style, layout, badge toggles</td><td>Your device (app sandbox)</td></tr></table>
-    <p>None of this leaves your device unless you turn on the optional features described in sections 4 and 5.</p>
-    <h2>4. Three optional features that use the network</h2>
-    <p>Weather is on by default and uses a preset city without requesting Location permission. Photo location is enabled after you first unlock Pro. iCloud settings sync is off by default. You can turn any of them off in Settings; with all three off, the app makes no network requests. Weather is free; photo location and iCloud sync are Pro features.</p>
-    <h3>4.1 Weather (optional, free)</h3>
+    <p>This data is used only on your device; it is never reported and never included in a crash report. The capture location embedded in a photo is covered in 5.2.</p>
+    <h2>4. Usage events and crash reports</h2>
+    <p>Nothing in this section needs to be turned on: it is part of the app, and there is currently no switch to disable it.</p>
+    <ul><li><strong>Usage events</strong> cover three things only: whether the frame started displaying (at most once a day), whether the paywall was opened, and how far the purchase flow got. Nothing else you tap in the app is recorded.</li>
+      <li><strong>Crash reports</strong> are created when the app quits unexpectedly, and contain the location of the error, device model, system version and app version.</li>
+      <li>Neither includes photos, album names, calendar events, home device names, cities or coordinates, or any text you type. They are not linked to your identity and are not used for advertising or tracking; the device identifier in them only distinguishes one installation from another.</li>
+      <li>These records are stored by the statistics and crash services we use and are not deleted automatically; we remove them only when we clear them by hand. Completing or restoring a purchase also sends a verification record containing no name, Apple ID or payment information (see section 6).</li>
+      <li>There is currently no switch to turn this reporting off. Deleting the app stops future reports; records already sent cannot be recalled.</li></ul>
+    <h2>5. Features that go online only after you turn them on</h2>
+    <p>All three are <strong>off by default</strong>, run only after you enable them, and can be switched off again at any time. The usage events and crash reports in section 4 are not among them. Weather is free; photo location and iCloud sync are Pro features.</p>
+    <h3>5.1 Weather (optional, free)</h3>
     <p>When enabled, the app uses <strong>your device's current location</strong> (or the city you pick manually in Settings) to ask Apple's WeatherKit for the current temperature and today's sunrise/sunset, shown on a badge or used for night dimming.</p>
-    <ul><li>The location is used only for that one weather request: <strong>coordinates are never stored, no movement history is kept, and nothing is synced with photos or settings</strong>. The first time you enable weather, the system asks for Location permission once; a refusal is not asked again. If you pick a city manually, no location is used at all.</li>
+    <ul><li>When you turn on weather, the app asks the system for your location to fetch the current temperature and today's sunrise/sunset. If you pick a city manually in Settings, no location is used at all.</li>
       <li>At most one request every 15 minutes, and only while the app is in the foreground.</li>
       <li>Offline, without permission or on failure, no placeholder or alert is shown; the last successful reading is quietly kept.</li>
       <li>Weather data comes from Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>, and the badge shows the source below the reading.</li>
       <li>To disable: Settings → Weather → Show weather badge → off. If "Follow sunrise / sunset" is also on, switch it back to "Custom schedule".</li></ul>
-    <h3>4.2 Photo location (optional)</h3>
+    <h3>5.2 Photo location (optional)</h3>
     <p>When enabled, the app reads the GPS coordinates embedded in the currently displayed photo and asks Apple's mapping service (CLGeocoder) to turn them into a place name such as "Hangzhou · Xihu", which is shown on the photo badge.</p>
     <ul><li>Only the photo currently on screen is looked up; other photos are never resolved or prefetched.</li>
       <li>Coordinates are rounded to roughly 2 km before being sent, to reduce precision and the number of requests.</li>
       <li>Returned place names are cached on your device only. We never receive or store the coordinates or the result.</li>
       <li>Coordinates are handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Turning the toggle off stops the requests.</li>
       <li>No Location permission is required: the coordinates come from the photo file, not from live device location.</li></ul>
-    <h3>4.3 iCloud settings sync (optional)</h3>
+    <h3>5.3 iCloud settings sync (optional)</h3>
     <p>When enabled, the app can sync settings (clock style, control layout, badge toggles) across your own devices using Apple's iCloud key-value storage. <strong>Syncing is manual only</strong>: data moves only when you tap "Upload this device" or "Use iCloud settings on this device" in Settings.</p>
     <ul><li><strong>Upload goes from this device to iCloud; replace goes from iCloud to this device — one direction at a time.</strong> Nothing syncs at launch or when a setting changes.</li>
       <li>For Home controls, a stable matching identifier is also synced (home, room and item names, type, and the capabilities that make up the selected control). It contains no device UUID or state values.</li>
       <li><strong>Never photos, album contents, calendar events or HomeKit accessory states.</strong></li>
       <li>The data lives in your own iCloud account. We cannot access, read or export it.</li>
       <li>To disable: Settings → iCloud Sync → off. To delete synced data: iOS Settings → Apple Account → iCloud → Manage Account Storage.</li></ul>
-    <h2>5. Purchases and subscriptions</h2>
-    <p>Pro subscriptions and the lifetime purchase are handled by Apple In-App Purchase. Payment details (card, billing address) are processed by Apple; we never see them and never receive your name or receipt. We only receive anonymised transaction data from Apple to determine whether your Pro entitlement is active.</p>
-    <h2>6. System permissions</h2>
+    <h2>6. Purchases and subscriptions</h2>
+    <p>Pro subscriptions and the lifetime purchase are handled by Apple In-App Purchase. Payment details (card, billing address) are processed by Apple; we never see them and never receive your name or receipt. We only receive anonymised transaction data from Apple to determine whether your Pro entitlement is active. Completing or restoring a purchase also sends a verification record containing no name, Apple ID or payment information, for the same purpose.</p>
+    <h2>7. System permissions</h2>
     <table><tr><th>Permission</th><th>Why</th><th>If declined</th></tr>
       <tr><td>Photos</td><td>Read the albums you selected for the slideshow</td><td>No photos; everything else works</td></tr>
       <tr><td>Calendar</td><td>Read today's events and birthdays</td><td>No calendar badge</td></tr>
       <tr><td>Home (HomeKit)</td><td>Read temperature/humidity, run scenes</td><td>No climate badge, no device control</td></tr>
-      <tr><td>Location (while in use)</td><td>Get weather and solar times for the current city; coordinates are discarded immediately</td><td>No weather badge; you can pick a city manually in Settings</td></tr></table>
+      <tr><td>Location (while in use)</td><td>Get weather and solar times for the current city</td><td>No weather badge; you can pick a city manually in Settings</td></tr></table>
     <p>The app does not request Camera, Microphone, Contacts or Health access.</p>
-    <h2>7. Retention and deletion</h2>
-    <p>All data lives on your device (and in your own iCloud if you enable sync). Deleting the app deletes all local data; iCloud data can be removed as described in section 4.3. Because we operate no server, there is no server-side data to delete.</p>
-    <h2>8. Children</h2>
+    <h2>8. Retention and deletion</h2>
+    <p>Deleting the app deletes all local data; iCloud settings can be removed as described in section 5.3. The usage events and crash reports in section 4 are stored by the services we use and are not deleted automatically; we remove them only when we clear them by hand. They are not linked to you, and we cannot find your records.</p>
+    <h2>9. Children</h2>
     <p>The app is not directed to children under 13 and does not knowingly collect their personal information. If you believe it has, contact us and we will help you remove local data.</p>
-    <h2>9. Your rights</h2>
-    <p>Depending on where you live, you may have the right to access, correct or delete your personal information, or to withdraw consent. Since the app sends no personal information to us, you can exercise these rights directly on your device (turn a toggle off, delete the app). You can also contact us at the address below.</p>
-    <h2>10. Changes to this policy</h2>
+    <h2>10. Your rights</h2>
+    <p>Depending on where you live, you may have the right to access, correct or delete your personal information, or to withdraw consent. Your photos, calendar and home data are never sent to the developer, so you can exercise these rights directly on your device (turn a toggle off, delete the app). The anonymous data in section 4 contains nothing that identifies you, so we cannot locate your records and cannot look them up or delete them on your behalf. You can also contact us at the address below.</p>
+    <h2>11. Changes to this policy</h2>
     <p>If a future version adds a feature that needs the network, we will update this page and its effective date, and explain the change in the app. Continued use means you accept the updated policy.</p>
-    <h2>11. About this page</h2>
+    <h2>12. About this page</h2>
     <p>This is a static page. It sets no cookies and loads no third-party scripts, fonts or analytics.</p>
-    <h2>12. Contact</h2>
+    <h2>13. Contact</h2>
     <p>Email: <a href="mailto:709816845@qq.com">709816845@qq.com</a> (we usually reply within 3 business days)</p>
   </article>
 
   <!-- 日本語 -->
   <article id="doc-ja" lang="ja" hidden>
     <h1>プライバシーポリシー</h1>
-    <p class="meta">適用日：2026 年 12 月 1 日 · バージョン 1.0</p>
+    <p class="meta">適用日：2026 年 12 月 9 日 · バージョン 1.1</p>
     <div class="lede"><strong>ひとことで言うと</strong>
-      Homeframe は写真フレームです。写真・カレンダー・ホームのデータはすべてこの iPhone または iPad の中だけにあり、アップロードも収集も追跡もされません。広告もサードパーティの解析もありません。</div>
+      Homeframe は写真フレームです。写真・カレンダー・ホームのデータはこの iPhone または iPad の中に留まり、アップロードも追跡もされず、広告もありません。私たちが受け取るのは匿名の利用イベントとクラッシュレポートだけで、写真や個人の内容は含まれません。</div>
     <h2>1. 私たちについて</h2>
     <p>Homeframe（中国語名「时光框」）は個人開発者が独自に開発・運営しています（以下「私たち」）。本ポリシーは、Homeframe の iOS / iPadOS アプリがお客様の情報をどのように扱うかを説明します。</p>
-    <p>本アプリには独自のサーバー、データベース、アカウントシステムがないため、個人情報をサーバーに保存することはありません。</p>
-    <h2>2. 収集しないもの</h2>
-    <ul><li>氏名、電話番号、メールアドレス、連絡先、位置情報は収集しません。</li>
-      <li>写真の内容をアップロード、バックアップ、読み取りすることはありません。写真はお客様の端末内でデコードされ表示されるだけです。</li>
-      <li>広告 SDK、解析 SDK、クラッシュレポートサービスは使用せず、IDFA などのデバイス識別子も使いません。</li>
-      <li>プロファイリングや行動分析は行わず、第三者への販売や共有も行いません。</li></ul>
+    <p>私たちはお客様の個人情報を保存しません。本アプリにアカウントシステムも私たち自身のデータベースもありません。私たちが受け取るのは、第 4 節に記載の匿名の利用イベントとクラッシュレポートだけです。</p>
+    <h2>2. 収集するもの、収集しないもの</h2>
+    <ul><li>写真、アルバム名、予定、誕生日、ホームデバイスの名前は、この端末内でのみ使われ、送信されず、クラッシュレポートにも含まれません。都市と座標の扱いは 5.1 と 5.2 に記載しています。</li>
+      <li>広告 SDK は使わず、アプリをまたいで追跡するための IDFA などの識別子も使いません。プロファイリングも行いません。</li>
+      <li>私たちが受け取るのは二つだけです。匿名の利用イベントとクラッシュレポートで、いずれもお客様と結び付けられることはなく、広告や追跡にも使われません。</li>
+      <li>本アプリにはアカウントがないため、これらの情報を特定の個人に対応付けることはできません。</li>
+      <li>第三者への販売や共有は行いません。</li></ul>
     <h2>3. 端末内だけで処理されるデータ</h2>
     <table><tr><th>データ</th><th>用途</th><th>保存場所</th></tr>
       <tr><td>写真ライブラリ</td><td>選択したアルバムの写真をスライドショーで表示</td><td>お客様の端末（システムの写真ライブラリ）</td></tr>
@@ -292,67 +317,75 @@
       <tr><td>カレンダーと誕生日</td><td>画面の隅に今日の予定を表示</td><td>お客様の端末（システムのカレンダー）</td></tr>
       <tr><td>ホームデータ</td><td>室内の温度・湿度を表示し、選択したシーンを実行</td><td>お客様の端末とホームハブ（ローカルネットワーク）</td></tr>
       <tr><td>アプリ設定</td><td>文字盤、レイアウト、バッジのオン/オフを記憶</td><td>お客様の端末（アプリのサンドボックス）</td></tr></table>
-    <p>これらのデータは、第 4 節と第 5 節の機能をお客様がご自身で有効にしない限り、端末の外に出ることはありません。</p>
-    <h2>4. ネットワークを使う三つの任意機能</h2>
-    <p>天気は既定でオンで、位置情報の許可を求めずに設定済みの都市を使用します。写真の撮影地点は Pro を初めて解除したときにオンになります。iCloud 設定同期は既定でオフです。これらはすべて設定でオフにできます。すべてオフの場合、本アプリはネットワークリクエストを一切送信しません。天気バッジは無料機能、写真の撮影地点と iCloud 同期は Pro 機能です。</p>
-    <h3>4.1 天気（任意・無料）</h3>
+    <p>これらのデータはこの端末内でのみ使われ、送信されず、クラッシュレポートにも含まれません。写真に埋め込まれた撮影地点については 5.2 をご覧ください。</p>
+    <h2>4. 利用イベントとクラッシュレポート</h2>
+    <p>この節の内容は、何かを有効にする必要はありません。アプリに組み込まれており、現在オフにするスイッチもありません。</p>
+    <ul><li><strong>利用イベント</strong>は三つだけです。フレームの表示が始まったか（1 日 1 回まで）、ペイウォールが開かれたか、購入の流れがどこまで進んだか。アプリ内のそれ以外の操作は記録しません。</li>
+      <li><strong>クラッシュレポート</strong>はアプリが予期せず終了したときに生成され、エラーの発生箇所、機種、システムのバージョン、アプリのバージョンを含みます。</li>
+      <li>いずれにも写真、アルバム名、予定、ホームデバイスの名前、都市と座標、入力された文字は含まれません。お客様と結び付けられることはなく、広告や追跡にも使われません。含まれるデバイス識別子は、インストールを区別するためだけに使います。</li>
+      <li>これらの記録は、私たちが利用する統計・クラッシュサービス上に保存され、自動的には削除されません。私たちが手動で削除したときに限り消えます。購入の完了時や復元時には、氏名・Apple ID・支払い情報を含まない確認記録も送信します（第 6 節）。</li>
+      <li>現在、この送信をオフにするスイッチはありません。アプリを削除すれば以後の送信は止まりますが、すでに送信された記録は取り消せません。</li></ul>
+    <h2>5. ご自身で有効にしたときだけ通信する機能</h2>
+    <p>三つはいずれも<strong>既定ではオフ</strong>で、お客様が有効にしたときだけ動作し、いつでもオフに戻せます。第 4 節の利用イベントとクラッシュレポートはここには含まれません。天気バッジは無料、写真の撮影地点と iCloud 同期は Pro 機能です。</p>
+    <h3>5.1 天気（任意・無料）</h3>
     <p>有効にすると、<strong>端末の現在地</strong>（または設定で手動指定した都市）の座標を使って Apple の WeatherKit に現在の気温と当日の日の出・日の入りを問い合わせ、バッジに表示したり夜間の減光に使ったりします。</p>
-    <ul><li>位置情報はこの一度の天気取得にだけ使い、<strong>座標の保存や軌跡の記録、写真や設定との同期はしません</strong>。初回有効化時にシステムが位置情報の許可を一度求め、拒否しても再度要求しません。設定で都市を手動選択すれば、位置情報はまったく使いません。</li>
+    <ul><li>天気を有効にすると、現在の気温と当日の日の出・日の入りを取得するために、システムへ位置情報を要求します。設定で都市を手動選択すれば、位置情報はまったく使いません。</li>
       <li>リクエストは 15 分に最大 1 回、アプリがフォアグラウンドのときだけ行います。</li>
       <li>オフライン時、未許可時、取得失敗時はプレースホルダーも通知も出さず、前回の成功データを静かに保持します。</li>
       <li>天気データは Apple が提供し、<a href="https://www.apple.com/legal/privacy/">Apple のプライバシーポリシー</a>に従います。バッジの下に出典を表示しています。</li>
       <li>無効化：設定 → 天気 → 天気バッジを表示 → オフ。「日の出・日没に合わせる」もオンの場合は「カスタム時間帯」に戻してください。</li></ul>
-    <h3>4.2 写真の撮影地点（任意）</h3>
+    <h3>5.2 写真の撮影地点（任意）</h3>
     <p>有効にすると、表示中の写真に埋め込まれた GPS 座標を読み取り、Apple の地図サービス（CLGeocoder）で「都市 · 区」のような地名に変換して写真バッジに表示します。</p>
     <ul><li>解析されるのは現在表示中の 1 枚だけです。他の写真を解析したり先読みしたりしません。</li>
       <li>座標は送信前に約 2 km に丸め、精度とリクエスト回数を抑えています。</li>
       <li>返された地名はお客様の端末にだけキャッシュされます。私たちは座標も地名も受け取らず、保存しません。</li>
       <li>座標は Apple が処理し、<a href="https://www.apple.com/legal/privacy/">Apple のプライバシーポリシー</a>が適用されます。本項目をオフにするとリクエストは止まります。</li>
       <li>この機能に「位置情報」の許可は不要です。座標は端末の現在位置ではなく写真ファイルから取得するためです。</li></ul>
-    <h3>4.3 iCloud 設定同期（任意）</h3>
+    <h3>5.3 iCloud 設定同期（任意）</h3>
     <p>有効にすると、Apple の iCloud キー値ストレージを使って、お客様ご自身の複数デバイス間で設定（文字盤、制御のレイアウト、バッジのオン/オフなど）を同期できます。<strong>同期は手動だけ</strong>で、設定ページの「本機の設定をアップロード」または「クラウドの設定で本機を上書き」を押したときだけデータが移動します。</p>
     <ul><li><strong>アップロードは本机からクラウドへ、ダウンロードはクラウドから本机へ、どちらか一方だけを行います。</strong>起動時や設定変更時に自動で同期することはありません。</li>
       <li>HomeKit の制御については、選択した項目を照合するための安定識別子（ホーム名・部屋名・名称・種類と、選択した構成本体を表す能力情報）も同期します。これらはデバイスの UUID や状態値ではありません。</li>
       <li><strong>写真、アルバムの内容、カレンダーの予定、HomeKit デバイスの状態は一切同期しません。</strong></li>
       <li>データはお客様自身の iCloud アカウントに保存され、私たちはアクセスも読み取りも書き出しもできません。</li>
       <li>無効化：設定 → iCloud 同期 → オフ。同期済みのデータは iOS の「設定 → Apple アカウント → iCloud → アカウントのストレージを管理」で削除できます。</li></ul>
-    <h2>5. 購入とサブスクリプション</h2>
-    <p>Pro のサブスクリプションと買い切りは Apple のアプリ内購入で処理されます。支払い情報（カード、請求先住所など）は Apple が処理し、私たちは見ることも、お客様の氏名や領収書を受け取ることもありません。Pro 権限が有効かどうかの判定に必要な、Apple から提供される匿名化された取引情報だけを受け取ります。</p>
-    <h2>6. システムの権限</h2>
+    <h2>6. 購入とサブスクリプション</h2>
+    <p>Pro のサブスクリプションと買い切りは Apple のアプリ内購入で処理されます。支払い情報（カード、請求先住所など）は Apple が処理し、私たちは見ることも、お客様の氏名や領収書を受け取ることもありません。Pro 権限が有効かどうかの判定に必要な、Apple から提供される匿名化された取引情報だけを受け取ります。購入の完了時や復元時には、氏名・Apple ID・支払い情報を含まない確認記録も送信し、同じ目的に使います。</p>
+    <h2>7. システムの権限</h2>
     <table><tr><th>権限</th><th>用途</th><th>拒否した場合</th></tr>
       <tr><td>写真</td><td>選択したアルバムをスライドショーで表示</td><td>写真は表示されませんが、他の機能は動作します</td></tr>
       <tr><td>カレンダー</td><td>今日の予定と誕生日を表示</td><td>カレンダーバッジは表示されません</td></tr>
       <tr><td>ホーム（HomeKit）</td><td>温度・湿度を表示し、シーンを実行</td><td>温湿度バッジは表示されず、デバイス操作もできません</td></tr>
-      <tr><td>位置情報（使用中）</td><td>現在都市の天気と日の出・日の入りを取得。座標は使い捨て</td><td>天気バッジは表示されません。設定で都市を手動選択できます</td></tr></table>
+      <tr><td>位置情報（使用中）</td><td>現在都市の天気と日の出・日の入りを取得</td><td>天気バッジは表示されません。設定で都市を手動選択できます</td></tr></table>
     <p>本アプリはカメラ、マイク、連絡先、ヘルスケアの権限を要求しません。</p>
-    <h2>7. データの保持と削除</h2>
-    <p>すべてのデータはお客様の端末（およびご自身で有効にした場合は iCloud）にあります。アプリを削除すれば本机のデータはすべて削除され、iCloud の設定は第 4.3 節の方法で削除できます。私たちはサーバーを運用していないため、サーバー側の削除は必要なく、行うこともできません。</p>
-    <h2>8. 子どもについて</h2>
+    <h2>8. データの保持と削除</h2>
+    <p>アプリを削除すれば本机のデータはすべて削除され、iCloud の設定は第 5.3 節の方法で削除できます。第 4 節の利用イベントとクラッシュレポートは、私たちが利用するサービス上に保存され、自動的には削除されません。私たちが手動で削除したときに限り消えます。これらはお客様と結び付けられていないため、私たちがお客様の記録を見つけることはできません。</p>
+    <h2>9. 子どもについて</h2>
     <p>本アプリは 13 歳未満の子どもを対象としておらず、意図的に個人情報を収集することもありません。もし該当する場合はご連絡ください。本机データの完全な削除をお手伝いします。</p>
-    <h2>9. お客様の権利</h2>
-    <p>中国個人情報保護法およびお住まいの地域の法律に基づき、個人情報へのアクセス、訂正、削除、同意の撤回を求める権利があります。本アプリは開発者に個人情報を送信しないため、これらの操作は基本的に端末上で直接行えます（機能のオフ、アプリの削除）。ご不明な点は文末のメールアドレスまでご連絡ください。</p>
-    <h2>10. ポリシーの変更</h2>
+    <h2>10. お客様の権利</h2>
+    <p>中国個人情報保護法およびお住まいの地域の法律に基づき、個人情報へのアクセス、訂正、削除、同意の撤回を求める権利があります。写真・カレンダー・ホームのデータは開発者に送信されないため、これらの操作は基本的に端末上で直接行えます（機能のオフ、アプリの削除）。第 4 節の匿名データにはお客様を特定できる情報が含まれないため、私たちはお客様の記録を特定できず、代理での開示や削除もできません。ご不明な点は文末のメールアドレスまでご連絡ください。</p>
+    <h2>11. ポリシーの変更</h2>
     <p>今後のバージョンでネットワークを使う機能を追加する場合、本ページと適用日を更新し、アプリ内でも説明します。更新後のポリシーは、引き続きご利用いただくことで同意したものとみなします。</p>
-    <h2>11. このページについて</h2>
+    <h2>12. このページについて</h2>
     <p>本ページは静的ページです。Cookie は使用せず、サードパーティのスクリプト、フォント、解析コードも読み込みません。</p>
-    <h2>12. お問い合わせ</h2>
+    <h2>13. お問い合わせ</h2>
     <p>メール：<a href="mailto:709816845@qq.com">709816845@qq.com</a>（通常 3 営業日以内に返信します）</p>
   </article>
 
   <!-- Français -->
   <article id="doc-fr" lang="fr" hidden>
     <h1>Politique de confidentialité</h1>
-    <p class="meta">Date d'effet : 1er décembre 2026 · Version 1.0</p>
+    <p class="meta">Date d'effet : 9 décembre 2026 · Version 1.1</p>
     <div class="lede"><strong>En bref</strong>
-      Homeframe est un cadre photo. Vos photos, votre calendrier et vos données Maison restent sur cet iPhone ou cet iPad : rien n'est envoyé, collecté ni suivi. Aucune publicité, aucune analyse tierce.</div>
+      Homeframe est un cadre photo. Vos photos, votre calendrier et vos données Maison restent sur cet iPhone ou cet iPad : rien n'est envoyé ni suivi, et il n'y a aucune publicité. Ce que nous recevons, ce sont des événements d'usage anonymes et des rapports d'erreur, pour corriger les problèmes et améliorer l'app ; ils ne contiennent jamais vos photos ni vos contenus personnels.</div>
     <h2>1. Qui nous sommes</h2>
     <p>Homeframe (nom chinois « 时光框 ») est conçu et exploité par un développeur indépendant (« nous »). La présente politique explique comment l'application Homeframe pour iOS et iPadOS traite vos informations.</p>
-    <p>Nous ne conservons aucune information personnelle sur un serveur : l'application n'a ni serveur, ni base de données, ni système de compte.</p>
-    <h2>2. Ce que nous ne collectons pas</h2>
-    <ul><li>Aucun nom, numéro de téléphone, adresse e-mail, carnet de contacts ni donnée de localisation.</li>
-      <li>Aucun contenu photo n'est envoyé, sauvegardé ou lu par nos soins. Les photos sont décodées et affichées uniquement sur votre appareil.</li>
-      <li>Aucun SDK publicitaire, d'analyse ou de rapport d'erreur, et aucun identifiant d'appareil tel que l'IDFA.</li>
-      <li>Aucun profilage, aucune analyse comportementale, aucune revente ni aucun partage de données avec des tiers.</li></ul>
+    <p>Nous ne conservons pas vos informations personnelles : l'app n'a ni système de compte ni base de données nous appartenant. Nous ne recevons que les événements d'usage anonymes et les rapports d'erreur décrits à la section 4.</p>
+    <h2>2. Ce que nous collectons, et ce que nous ne collectons pas</h2>
+    <ul><li>Les photos, noms d'albums, événements du calendrier, anniversaires et noms d'appareils Maison servent uniquement sur cet appareil. Ils ne sont jamais transmis et ne figurent jamais dans un rapport d'erreur. Les villes et coordonnées sont traitées aux sections 5.1 et 5.2.</li>
+      <li>Aucun SDK publicitaire, aucun identifiant tel que l'IDFA permettant de vous suivre d'une app à l'autre, et aucun profilage.</li>
+      <li>Nous ne recevons que deux choses : des événements d'usage anonymes et des rapports d'erreur. Ni l'un ni l'autre n'est lié à votre identité, ni utilisé à des fins publicitaires ou de suivi.</li>
+      <li>L'app n'a pas de compte : ces informations ne peuvent pas être rattachées à une personne précise.</li>
+      <li>Nous ne vendons ni ne partageons de données avec des tiers.</li></ul>
     <h2>3. Données traitées uniquement sur votre appareil</h2>
     <table><tr><th>Donnée</th><th>Finalité</th><th>Où elle réside</th></tr>
       <tr><td>Photothèque</td><td>Afficher les photos des albums choisis en diaporama</td><td>Votre appareil (photothèque système)</td></tr>
@@ -360,67 +393,75 @@
       <tr><td>Calendrier et anniversaires</td><td>Afficher les événements du jour dans un coin</td><td>Votre appareil (calendrier système)</td></tr>
       <tr><td>Données Maison</td><td>Afficher température/humidité intérieures, exécuter les scènes que vous touchez</td><td>Votre appareil et votre hub domotique (réseau local)</td></tr>
       <tr><td>Réglages de l'app</td><td>Mémoriser le cadran, la disposition, les badges</td><td>Votre appareil (bac à sable de l'app)</td></tr></table>
-    <p>Aucune de ces données ne quitte votre appareil, sauf si vous activez vous-même les fonctions décrites aux sections 4 et 5.</p>
-    <h2>4. Trois fonctions facultatives qui utilisent le réseau</h2>
-    <p>La météo est activée par défaut et utilise une ville prédéfinie sans demander d'autorisation de localisation. Le lieu des photos est activé après votre premier déverrouillage de Pro. La synchro iCloud des réglages est désactivée par défaut. Vous pouvez désactiver ces trois fonctions dans les réglages. Toutes trois désactivées, l'application n'émet aucune requête réseau. Le badge météo est gratuit ; le lieu des photos et la synchro iCloud sont des fonctions Pro.</p>
-    <h3>4.1 Météo (facultatif, gratuit)</h3>
+    <p>Ces données ne servent que sur cet appareil : elles ne sont jamais transmises et ne figurent jamais dans un rapport d'erreur. Le lieu de prise de vue intégré à une photo est traité à la section 5.2.</p>
+    <h2>4. Événements d'usage et rapports d'erreur</h2>
+    <p>Rien dans cette section ne s'active : cela fait partie de l'app, et il n'existe actuellement aucun interrupteur pour le désactiver.</p>
+    <ul><li><strong>Événements d'usage</strong> : trois choses seulement — si le cadre a commencé à s'afficher (au plus une fois par jour), si l'écran d'achat a été ouvert, et jusqu'où le parcours d'achat est allé. Aucun autre appui dans l'app n'est enregistré.</li>
+      <li><strong>Rapports d'erreur</strong> : créés lorsque l'app se ferme de façon inattendue ; ils contiennent l'emplacement de l'erreur, le modèle d'appareil, la version du système et la version de l'app.</li>
+      <li>Aucun des deux ne contient de photos, noms d'albums, événements du calendrier, noms d'appareils Maison, villes ou coordonnées, ni le texte que vous saisissez. Ils ne sont pas liés à votre identité et ne servent ni à la publicité ni au suivi ; l'identifiant d'appareil qu'ils contiennent sert uniquement à distinguer une installation d'une autre.</li>
+      <li>Ces enregistrements sont conservés par les services de statistiques et de rapports d'erreur que nous utilisons et ne sont pas supprimés automatiquement : ils ne disparaissent que lorsque nous les effaçons manuellement. La fin ou la restauration d'un achat envoie aussi un enregistrement de vérification sans nom, identifiant Apple ni information de paiement (section 6).</li>
+      <li>Il n'existe actuellement aucun interrupteur pour désactiver cette transmission. Supprimer l'app arrête les envois futurs ; les enregistrements déjà envoyés ne peuvent pas être rappelés.</li></ul>
+    <h2>5. Fonctions qui ne se connectent qu'après votre activation</h2>
+    <p>Ces trois fonctions sont <strong>désactivées par défaut</strong>, ne s'activent que sur votre action et peuvent être coupées à tout moment. Les événements d'usage et rapports d'erreur de la section 4 n'en font pas partie. Le badge météo est gratuit ; le lieu des photos et la synchro iCloud sont des fonctions Pro.</p>
+    <h3>5.1 Météo (facultatif, gratuit)</h3>
     <p>Une fois activée, l'app utilise <strong>la position actuelle de l'appareil</strong> (ou la ville que vous choisissez dans les réglages) pour demander à WeatherKit d'Apple la température actuelle et les heures de lever/coucher du soleil, affichées sur le badge ou utilisées pour l'atténuation nocturne.</p>
-    <ul><li>La position ne sert qu'à cette unique requête : <strong>aucun enregistrement des coordonnées, aucun historique de déplacement, aucune synchronisation avec les photos ou les réglages</strong>. Lors de la première activation, le système demande une fois l'autorisation de localisation ; un refus n'entraîne pas de nouvelle demande. Si vous choisissez une ville manuellement, la localisation n'est plus utilisée du tout.</li>
+    <ul><li>Quand vous activez la météo, l'app demande votre position au système pour obtenir la température actuelle et les heures de lever et coucher du soleil. Si vous choisissez une ville manuellement dans les réglages, la localisation n'est pas utilisée du tout.</li>
       <li>Au plus une requête toutes les 15 minutes, et uniquement lorsque l'app est au premier plan.</li>
       <li>Hors ligne, sans autorisation ou en cas d'échec, aucun placeholder ni alerte : la dernière donnée réussie est conservée discrètement.</li>
       <li>Les données météo proviennent d'Apple et relèvent de la <a href="https://www.apple.com/legal/privacy/">politique de confidentialité d'Apple</a> ; la source est indiquée sous le badge.</li>
       <li>Pour désactiver : Réglages → Météo → Afficher le badge météo → non. Si « Suivre lever / coucher » est aussi actif, repassez à « Horaires personnalisés ».</li></ul>
-    <h3>4.2 Lieu de prise des photos (facultatif)</h3>
+    <h3>5.2 Lieu de prise des photos (facultatif)</h3>
     <p>Une fois activée, l'app lit les coordonnées GPS intégrées à la photo affichée et demande au service de cartographie d'Apple (CLGeocoder) de les convertir en un nom comme « Paris · 5e arr. », affiché sur le badge photo.</p>
     <ul><li>Seule la photo actuellement affichée est géocodée ; les autres ne sont jamais résolues ni préchargées.</li>
       <li>Les coordonnées sont arrondies à environ 2 km avant l'envoi, pour réduire la précision et le nombre de requêtes.</li>
       <li>Les noms obtenus ne sont mis en cache que sur votre appareil. Nous ne recevons ni ne conservons les coordonnées ni le résultat.</li>
       <li>Les coordonnées sont traitées par Apple sous la <a href="https://www.apple.com/legal/privacy/">politique de confidentialité d'Apple</a>. Désactiver l'option arrête les requêtes.</li>
       <li>Cette fonction ne nécessite pas l'autorisation de localisation : les coordonnées viennent du fichier photo, pas de la position actuelle de l'appareil.</li></ul>
-    <h3>4.3 Synchro iCloud des réglages (facultatif)</h3>
+    <h3>5.3 Synchro iCloud des réglages (facultatif)</h3>
     <p>Une fois activée, l'app peut synchroniser vos réglages (cadran, disposition des commandes, badges) entre vos propres appareils via le stockage clé-valeur iCloud d'Apple. <strong>La synchro est manuelle</strong> : les données ne se déplacent que lorsque vous touchez « Envoyer cet appareil » ou « Remplacer cet appareil par iCloud » dans les réglages.</p>
     <ul><li><strong>L'envoi va de cet appareil vers iCloud, le remplacement va d'iCloud vers cet appareil : une seule direction à la fois.</strong> Aucune synchronisation automatique au lancement ni lors d'un changement de réglage.</li>
       <li>Pour les commandes Maison, un identifiant stable de correspondance est également synchronisé (nom du foyer, de la pièce, nom, type et capacités de l'élément sélectionné). Il ne contient ni UUID d'appareil ni valeur d'état.</li>
       <li><strong>Ni photos, ni contenu des albums, ni événements du calendrier, ni état des accessoires HomeKit ne sont synchronisés.</strong></li>
       <li>Les données résident dans votre propre compte iCloud. Nous ne pouvons ni y accéder, ni les lire, ni les exporter.</li>
       <li>Pour désactiver : Réglages → Synchro iCloud → non. Pour supprimer les données synchronisées : Réglages iOS → Compte Apple → iCloud → Gérer le stockage du compte.</li></ul>
-    <h2>5. Achats et abonnements</h2>
-    <p>Les abonnements Pro et l'achat à vie passent par les achats intégrés d'Apple. Les informations de paiement (carte, adresse de facturation) sont traitées par Apple ; nous ne les voyons jamais et ne recevons ni votre nom ni votre reçu. Nous ne recevons d'Apple que des données de transaction anonymisées, pour déterminer si votre accès Pro est actif.</p>
-    <h2>6. Autorisations système</h2>
+    <h2>6. Achats et abonnements</h2>
+    <p>Les abonnements Pro et l'achat à vie passent par les achats intégrés d'Apple. Les informations de paiement (carte, adresse de facturation) sont traitées par Apple ; nous ne les voyons jamais et ne recevons ni votre nom ni votre reçu. Nous ne recevons d'Apple que des données de transaction anonymisées, pour déterminer si votre accès Pro est actif. La fin ou la restauration d'un achat envoie aussi un enregistrement de vérification, sans nom, identifiant Apple ni information de paiement, dans le même but.</p>
+    <h2>7. Autorisations système</h2>
     <table><tr><th>Autorisation</th><th>Finalité</th><th>Si refusée</th></tr>
       <tr><td>Photos</td><td>Lire les albums choisis pour le diaporama</td><td>Aucune photo ; le reste fonctionne</td></tr>
       <tr><td>Calendrier</td><td>Lire les événements et anniversaires du jour</td><td>Aucun badge calendrier</td></tr>
       <tr><td>Maison (HomeKit)</td><td>Lire température/humidité, exécuter des scènes</td><td>Aucun badge climat, aucun contrôle d'appareil</td></tr>
-      <tr><td>Localisation (pendant l'utilisation)</td><td>Obtenir la météo et les heures solaires de la ville courante ; coordonnées jetées aussitôt</td><td>Aucun badge météo ; vous pouvez choisir une ville manuellement</td></tr></table>
+      <tr><td>Localisation (pendant l'utilisation)</td><td>Obtenir la météo et les heures solaires de la ville courante </td><td>Aucun badge météo ; vous pouvez choisir une ville manuellement</td></tr></table>
     <p>L'app ne demande pas d'accès à la caméra, au micro, aux contacts ni à la santé.</p>
-    <h2>7. Conservation et suppression</h2>
-    <p>Toutes les données se trouvent sur votre appareil (et dans votre propre iCloud si vous activez la synchro). Supprimer l'app efface toutes les données locales ; les données iCloud se suppriment comme indiqué à la section 4.3. Nous n'exploitons aucun serveur : il n'y a donc rien à supprimer côté serveur.</p>
-    <h2>8. Enfants</h2>
+    <h2>8. Conservation et suppression</h2>
+    <p>Supprimer l'app efface toutes les données locales ; les réglages iCloud se suppriment comme indiqué à la section 5.3. Les événements d'usage et rapports d'erreur de la section 4 sont conservés par les services que nous utilisons et ne sont pas supprimés automatiquement : ils ne disparaissent que lorsque nous les effaçons manuellement ; ils ne sont pas liés à vous et nous ne pouvons pas retrouver vos enregistrements.</p>
+    <h2>9. Enfants</h2>
     <p>L'application ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment leurs données personnelles. Si vous pensez que c'est le cas, contactez-nous : nous vous aiderons à supprimer les données locales.</p>
-    <h2>9. Vos droits</h2>
-    <p>Conformément à la loi chinoise sur la protection des informations personnelles et aux lois de votre région, vous pouvez accéder à vos informations personnelles, les corriger ou les supprimer, ou retirer votre consentement. Comme l'app n'envoie aucune information personnelle au développeur, ces opérations s'effectuent généralement directement sur l'appareil (désactiver une option, supprimer l'app). Pour toute question, écrivez-nous à l'adresse ci-dessous.</p>
-    <h2>10. Modifications de cette politique</h2>
+    <h2>10. Vos droits</h2>
+    <p>Conformément à la loi chinoise sur la protection des informations personnelles et aux lois de votre région, vous pouvez accéder à vos informations personnelles, les corriger ou les supprimer, ou retirer votre consentement. Vos photos, votre calendrier et vos données Maison ne sont jamais envoyés au développeur : ces actions s'effectuent directement sur l'appareil (désactiver une option, supprimer l'app). Les données anonymes de la section 4 ne contiennent rien qui vous identifie : nous ne pouvons donc ni retrouver ni supprimer vos enregistrements pour vous. Pour toute question, écrivez-nous à l'adresse ci-dessous.</p>
+    <h2>11. Modifications de cette politique</h2>
     <p>Si une version future ajoute une fonction nécessitant le réseau, nous mettrons à jour cette page et sa date d'effet, et l'expliquerons dans l'app. La poursuite de l'utilisation vaut acceptation de la politique mise à jour.</p>
-    <h2>11. À propos de cette page</h2>
+    <h2>12. À propos de cette page</h2>
     <p>Cette page est statique. Elle ne dépose aucun cookie et ne charge aucun script, police ou outil d'analyse tiers.</p>
-    <h2>12. Nous contacter</h2>
+    <h2>13. Nous contacter</h2>
     <p>E-mail : <a href="mailto:709816845@qq.com">709816845@qq.com</a> (nous répondons généralement sous 3 jours ouvrés)</p>
   </article>
 
   <!-- Español -->
   <article id="doc-es" lang="es" hidden>
     <h1>Política de privacidad</h1>
-    <p class="meta">Fecha de efecto: 1 de diciembre de 2026 · Versión 1.0</p>
+    <p class="meta">Fecha de efecto: 9 de diciembre de 2026 · Versión 1.1</p>
     <div class="lede"><strong>En resumen</strong>
-      Homeframe es un marco de fotos. Tus fotos, tu calendario y tus datos de Casa permanecen en este iPhone o iPad: nada se sube, se recopila o se rastrea. Sin anuncios ni análisis de terceros.</div>
+      Homeframe es un marco de fotos. Tus fotos, tu calendario y tus datos de Casa permanecen en este iPhone o iPad: nada se sube ni se rastrea, y no hay anuncios. Lo que sí recibimos son eventos de uso anónimos e informes de errores, para corregir problemas y mejorar la app; nunca incluyen tus fotos ni tu contenido personal.</div>
     <h2>1. Quiénes somos</h2>
     <p>Homeframe (nombre chino « 时光框 ») ha sido desarrollado y operado de forma independiente por un desarrollador individual («nosotros»). Esta política explica cómo la app Homeframe para iOS y iPadOS trata tu información.</p>
-    <p>No guardamos tu información personal en ningún servidor, porque la app no tiene servidor, base de datos ni sistema de cuentas.</p>
-    <h2>2. Lo que no recopilamos</h2>
-    <ul><li>No recopilamos tu nombre, número de teléfono, correo electrónico, contactos ni datos de ubicación.</li>
-      <li>No subimos, copiamos ni leemos el contenido de tus fotos. Las fotos se decodifican y muestran solo en tu dispositivo.</li>
-      <li>No usamos SDK publicitarios, de análisis ni de informes de errores, ni identificadores de dispositivo como el IDFA.</li>
-      <li>No elaboramos perfiles ni analizamos comportamientos, y no vendemos ni compartimos datos con terceros.</li></ul>
+    <p>No guardamos tu información personal: la app no tiene sistema de cuentas ni base de datos propia. Solo recibimos los eventos de uso anónimos y los informes de errores descritos en la sección 4.</p>
+    <h2>2. Lo que recopilamos y lo que no</h2>
+    <ul><li>Las fotos, nombres de álbumes, eventos del calendario, cumpleaños y nombres de dispositivos de Casa se usan solo en este dispositivo. Nunca se envían ni entran en un informe de errores. Las ciudades y coordenadas se tratan en las secciones 5.1 y 5.2.</li>
+      <li>Sin SDK publicitarios, sin IDFA ni otros identificadores para rastrearte entre apps, y sin elaboración de perfiles.</li>
+      <li>Solo recibimos dos cosas: eventos de uso anónimos e informes de errores. Ninguno se vincula a tu identidad ni se usa para publicidad o seguimiento.</li>
+      <li>La app no tiene cuenta, así que esta información no puede asociarse a una persona concreta.</li>
+      <li>No vendemos ni compartimos datos con terceros.</li></ul>
     <h2>3. Datos procesados solo en tu dispositivo</h2>
     <table><tr><th>Dato</th><th>Finalidad</th><th>Dónde está</th></tr>
       <tr><td>Fototeca</td><td>Mostrar las fotos de los álbumes elegidos en presentación</td><td>Tu dispositivo (fototeca del sistema)</td></tr>
@@ -428,50 +469,57 @@
       <tr><td>Calendario y cumpleaños</td><td>Mostrar los eventos de hoy en una esquina</td><td>Tu dispositivo (calendario del sistema)</td></tr>
       <tr><td>Datos de Casa</td><td>Mostrar temperatura y humedad interiores, ejecutar las escenas que toques</td><td>Tu dispositivo y tu concentrador (red local)</td></tr>
       <tr><td>Ajustes de la app</td><td>Recordar esfera, diseño e interruptores de insignias</td><td>Tu dispositivo (zona de pruebas de la app)</td></tr></table>
-    <p>Ninguno de estos datos sale de tu dispositivo salvo que actives tú mismo las funciones de las secciones 4 y 5.</p>
-    <h2>4. Tres funciones opcionales que usan la red</h2>
-    <p>El tiempo está activado por defecto y usa una ciudad predefinida sin pedir permiso de ubicación. El lugar de las fotos se activa la primera vez que desbloqueas Pro. La sincronización iCloud está desactivada por defecto. Puedes desactivar las tres en Ajustes; con las tres apagadas, la app no envía ninguna petición de red. La insignia del tiempo es gratuita; el lugar de las fotos y la sincronización iCloud son funciones Pro.</p>
-    <h3>4.1 Tiempo (opcional, gratuito)</h3>
+    <p>Estos datos se usan solo en tu dispositivo: nunca se envían ni entran en un informe de errores. El lugar de captura incrustado en una foto se trata en 5.2.</p>
+    <h2>4. Eventos de uso e informes de errores</h2>
+    <p>Nada de esta sección hay que activarlo: forma parte de la app y actualmente no hay ningún interruptor para desactivarlo.</p>
+    <ul><li><strong>Eventos de uso</strong>: solo tres cosas — si el marco empezó a mostrarse (como máximo una vez al día), si se abrió la pantalla de compra y hasta dónde llegó el proceso de compra. No se registra nada más que toques dentro de la app.</li>
+      <li><strong>Informes de errores</strong>: se generan cuando la app se cierra de forma inesperada e incluyen el lugar del error, el modelo, la versión del sistema y la versión de la app.</li>
+      <li>Ninguno de los dos incluye fotos, nombres de álbumes, eventos del calendario, nombres de dispositivos de Casa, ciudades o coordenadas, ni el texto que escribas. No están vinculados a tu identidad ni se usan para publicidad o seguimiento; el identificador de dispositivo que contienen solo sirve para distinguir una instalación de otra.</li>
+      <li>Estos registros se guardan en los servicios de estadísticas e informes de errores que utilizamos y no se eliminan automáticamente: solo desaparecen cuando los borramos a mano. Al completar o restaurar una compra también se envía un registro de verificación sin nombre, Apple ID ni información de pago (sección 6).</li>
+      <li>Actualmente no hay ningún interruptor para desactivar este envío. Al borrar la app se detienen los envíos futuros, pero los registros ya enviados no se pueden recuperar.</li></ul>
+    <h2>5. Funciones que solo se conectan cuando tú las activas</h2>
+    <p>Las tres están <strong>desactivadas por defecto</strong>, solo funcionan cuando las activas y puedes apagarlas en cualquier momento. Los eventos de uso y los informes de errores de la sección 4 no están aquí. La insignia del tiempo es gratuita; el lugar de las fotos y la sincronización iCloud son funciones Pro.</p>
+    <h3>5.1 Tiempo (opcional, gratuito)</h3>
     <p> Cuando se activa, la app usa <strong>la ubicación actual del dispositivo</strong> (o la ciudad que elijas en ajustes) para pedir a WeatherKit de Apple la temperatura actual y la salida y puesta de sol de hoy, mostradas en la insignia o usadas para el oscurecido nocturno.</p>
-    <ul><li>La ubicación solo sirve para esa consulta: <strong>no guardamos coordenadas, no registramos desplazamientos ni las sincronizamos con fotos o ajustes</strong>. Al activarlo la primera vez, el sistema pide permiso una vez; si lo rechazas, no vuelve a pedirlo. Si eliges una ciudad manualmente, no se usa la ubicación en absoluto.</li>
+    <ul><li>Cuando activas el tiempo, la app pide tu ubicación al sistema para obtener la temperatura actual y la salida y puesta de sol de hoy. Si eliges una ciudad manualmente en ajustes, no se usa la ubicación en absoluto.</li>
       <li>Como máximo una petición cada 15 minutos y solo con la app en primer plano.</li>
       <li>Sin red, sin permiso o si falla, no aparece ningún marcador ni aviso: se conserva discretamente el último dato correcto.</li>
       <li>Los datos meteorológicos provienen de Apple y se rigen por la <a href="https://www.apple.com/legal/privacy/">política de privacidad de Apple</a>; la fuente se indica bajo la insignia.</li>
       <li>Para desactivarlo: Ajustes → Tiempo → Mostrar insignia del tiempo → no. Si también está activo «Seguir amanecer / atardecer», vuelve a «Horario personalizado».</li></ul>
-    <h3>4.2 Lugar de captura de las fotos (opcional)</h3>
+    <h3>5.2 Lugar de captura de las fotos (opcional)</h3>
     <p>Cuando se activa, la app lee las coordenadas GPS incrustadas en la foto que se está mostrando y pide al servicio de mapas de Apple (CLGeocoder) que las convierta en un nombre como «París · 5e», que aparece en la insignia de la foto.</p>
     <ul><li>Solo se consulta la foto visible en ese momento; las demás nunca se resuelven ni se precargan.</li>
       <li>Las coordenadas se redondean a unos 2 km antes del envío, para reducir la precisión y el número de peticiones.</li>
       <li>Los nombres obtenidos se guardan en caché solo en tu dispositivo. Nosotros nunca recibimos ni guardamos las coordenadas ni el resultado.</li>
       <li>Las coordenadas las procesa Apple conforme a su <a href="https://www.apple.com/legal/privacy/">política de privacidad</a>. Desactivar la opción detiene las peticiones.</li>
       <li>Esta función no necesita permiso de Ubicación: las coordenadas vienen del archivo de la foto, no de la posición actual del dispositivo.</li></ul>
-    <h3>4.3 Sincronización de ajustes con iCloud (opcional)</h3>
+    <h3>5.3 Sincronización de ajustes con iCloud (opcional)</h3>
     <p>Al activarla, la app puede sincronizar tus ajustes (esfera, disposición de controles, insignias) entre tus propios dispositivos mediante el almacén clave-valor de iCloud de Apple. <strong>La sincronización es manual</strong>: los datos solo se mueven cuando pulsas «Subir este dispositivo» o «Usar los ajustes de iCloud en este dispositivo» en la página de ajustes.</p>
     <ul><li><strong>La subida va de este dispositivo a iCloud y el reemplazo va de iCloud a este dispositivo: una sola dirección cada vez.</strong> No hay sincronización automática al iniciar ni al cambiar un ajuste.</li>
       <li>Para los controles de Casa también se sincroniza un identificador estable de correspondencia (nombre de la casa, de la habitación, nombre, tipo y capacidades del elemento elegido). No contiene UUID de dispositivo ni valores de estado.</li>
       <li><strong>No se sincronizan fotos, contenido de álbumes, eventos del calendario ni el estado de los accesorios HomeKit.</strong></li>
       <li>Los datos residen en tu propia cuenta de iCloud. Nosotros no podemos acceder a ellos, leerlos ni exportarlos.</li>
       <li>Para desactivarlo: Ajustes → Sincronización iCloud → no. Para borrar los datos sincronizados: Ajustes de iOS → Cuenta de Apple → iCloud → Gestionar almacenamiento de la cuenta.</li></ul>
-    <h2>5. Compras y suscripciones</h2>
-    <p>Las suscripciones Pro y la compra de por vida se realizan mediante las compras integradas de Apple. Los datos de pago (tarjeta, dirección de facturación) los procesa Apple; nosotros nunca los vemos ni recibimos tu nombre ni tu recibo. Solo recibimos de Apple datos de transacción anonimizados para determinar si tu acceso Pro está activo.</p>
-    <h2>6. Permisos del sistema</h2>
+    <h2>6. Compras y suscripciones</h2>
+    <p>Las suscripciones Pro y la compra de por vida se realizan mediante las compras integradas de Apple. Los datos de pago (tarjeta, dirección de facturación) los procesa Apple; nosotros nunca los vemos ni recibimos tu nombre ni tu recibo. Solo recibimos de Apple datos de transacción anonimizados para determinar si tu acceso Pro está activo. Al completar o restaurar una compra también se envía un registro de verificación sin nombre, Apple ID ni información de pago, con el mismo fin.</p>
+    <h2>7. Permisos del sistema</h2>
     <table><tr><th>Permiso</th><th>Finalidad</th><th>Si lo rechazas</th></tr>
       <tr><td>Fotos</td><td>Leer los álbumes elegidos para la presentación</td><td>No se muestran fotos; todo lo demás funciona</td></tr>
       <tr><td>Calendario</td><td>Leer los eventos y cumpleaños de hoy</td><td>Sin insignia de calendario</td></tr>
       <tr><td>Casa (HomeKit)</td><td>Leer temperatura y humedad, ejecutar escenas</td><td>Sin insignia de clima ni control de dispositivos</td></tr>
-      <tr><td>Ubicación (durante el uso)</td><td>Obtener el tiempo y los horarios solares de la ciudad actual; las coordenadas se descartan al instante</td><td>Sin insignia del tiempo; puedes elegir una ciudad manualmente</td></tr></table>
+      <tr><td>Ubicación (durante el uso)</td><td>Obtener el tiempo y los horarios solares de la ciudad actual</td><td>Sin insignia del tiempo; puedes elegir una ciudad manualmente</td></tr></table>
     <p>La app no solicita acceso a cámara, micrófono, contactos ni salud.</p>
-    <h2>7. Conservación y eliminación</h2>
-    <p>Todos los datos están en tu dispositivo (y en tu propio iCloud si activas la sincronización). Al borrar la app se eliminan todos los datos locales; los de iCloud se borran como se indica en la sección 4.3. Como no contamos con servidor, no hay datos en servidor que eliminar.</p>
-    <h2>8. Menores de edad</h2>
+    <h2>8. Conservación y eliminación</h2>
+    <p>Al borrar la app se eliminan todos los datos locales; los ajustes de iCloud se borran como se indica en la sección 5.3. Los eventos de uso y los informes de errores de la sección 4 se guardan en los servicios que utilizamos y no se eliminan automáticamente: solo desaparecen cuando los borramos a mano; no están vinculados a ti y no podemos encontrar tus registros.</p>
+    <h2>9. Menores de edad</h2>
     <p>La app no va dirigida a menores de 13 años y no recopila deliberadamente su información personal. Si crees que es así, escríbenos y te ayudaremos a eliminar los datos locales.</p>
-    <h2>9. Tus derechos</h2>
-    <p>Según la Ley de Protección de Información Personal de China y las leyes de tu región, tienes derecho a acceder, corregir o eliminar tu información personal, o a retirar tu consentimiento. Como la app no envía información personal al desarrollador, estas acciones se realizan básicamente en el dispositivo (desactivar una opción, borrar la app). Si tienes dudas, escríbenos a la dirección del final.</p>
-    <h2>10. Cambios en esta política</h2>
+    <h2>10. Tus derechos</h2>
+    <p>Según la Ley de Protección de Información Personal de China y las leyes de tu región, tienes derecho a acceder, corregir o eliminar tu información personal, o a retirar tu consentimiento. Tus fotos, tu calendario y tus datos de Casa nunca se envían al desarrollador, así que estas acciones se hacen en el propio dispositivo (desactivar una opción, borrar la app). Los datos anónimos de la sección 4 no contienen nada que te identifique, así que no podemos localizar tus registros ni consultarlos o eliminarlos en tu nombre. Si tienes dudas, escríbenos a la dirección del final.</p>
+    <h2>11. Cambios en esta política</h2>
     <p>Si una versión futura añade una función que requiera red, actualizaremos esta página y su fecha de efecto, y lo explicaremos en la app. Seguir usando la app implica aceptar la política actualizada.</p>
-    <h2>11. Sobre esta página</h2>
+    <h2>12. Sobre esta página</h2>
     <p>Esta página es estática. No usa cookies ni carga scripts, fuentes ni herramientas de análisis de terceros.</p>
-    <h2>12. Contacto</h2>
+    <h2>13. Contacto</h2>
     <p>Correo: <a href="mailto:709816845@qq.com">709816845@qq.com</a> (normalmente respondemos en 3 días laborables)</p>
   </article>
   <p class="foot">
